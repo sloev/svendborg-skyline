@@ -3,9 +3,6 @@ name: Udgiv hjemmeside (GitHub Pages)
 # Arkivet er lukket: siden viser kun en besked. Slå GitHub Pages fra under Settings → Pages for at fjerne den helt.
 
 on:
-  push:
-    branches: [master]
-    paths: ['public/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
